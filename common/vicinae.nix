@@ -3,5 +3,5 @@
     vicinae
   ];
 
-  hjem.users.zephyr.xdg.config.files."vicinae".source = "/home/zephyr/Documents/nixos/common/vicinae/settings.json";
+  hjem.users.zephyr.xdg.config.files."vicinae".source = "/home/zephyr/Documents/nixos/common/vicinae";
 }
