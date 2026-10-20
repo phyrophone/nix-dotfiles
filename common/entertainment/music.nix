@@ -2,8 +2,9 @@
   environment.systemPackages = with pkgs; [
     spotify
 
-    musescore
-    muse-sounds-manager
-    audacity
+    # TODO: re-add when build failure is fixed
+    # musescore
+    # muse-sounds-manager
+    # audacity
   ];
 }
