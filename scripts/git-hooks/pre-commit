@@ -1,0 +1,5 @@
+#!/usr/bin/env fish
+
+if set todos "$(git --no-pager -c color.ui=always  grep --context 10 --full-name --heading --line-number "TODO" -- ":(exclude)./scripts/git-hooks/pre-commit")"
+    echo $todos
+end
