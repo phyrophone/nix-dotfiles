@@ -3,6 +3,7 @@
     enable = true;
     config = [
       {
+        core.excludesFile = "/home/zephyr/Documents/nixos/common/git/global-gitignore";
         init.defaultBranch = "main";
         user = {
           email = "255566614+phyrophone@users.noreply.github.com";
