@@ -1,27 +1,9 @@
 {
-  inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-
-    disko.url = "github:nix-community/disko";
-    disko.inputs.nixpkgs.follows = "nixpkgs";
-
-    preservation.url = "github:rebmit/preservation?rev=62d6b876401a91e974da3a383393f0974b78ebdf";
-
-    hjem = {
-      url = "github:feel-co/hjem";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    niri.url = "github:epireyn/niri-flake";
-
-    kclock.url = "github:phyrophone/kclock";
-    kclock.flake = false;
-
-    nix-index-database.url = "github:nix-community/nix-index-database";
-    nix-index-database.inputs.nixpkgs.follows = "nixpkgs";
-  };
-
-  outputs = inputs: {
+  outputs = { self }:
+  let
+    inputs = import ./.tack;
+  in
+  {
     nixosConfigurations = {
       pc = inputs.nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";

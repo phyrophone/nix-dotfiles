@@ -1,0 +1,37 @@
+# tack pins
+# edit by hand or with tack add / rm / alias
+# nix reads pins.lock.json
+# this file drives tack update
+
+[inputs]
+
+[inputs.disko]
+url = "github:nix-community/disko"
+
+[inputs.disko.follows]
+nixpkgs = "nixpkgs"
+
+[inputs.hjem]
+url = "github:feel-co/hjem"
+
+[inputs.hjem.follows]
+nixpkgs = "nixpkgs"
+
+[inputs.kclock]
+url = "github:phyrophone/kclock"
+type = "fetch"
+
+[inputs.niri]
+url = "github:epireyn/niri-flake"
+
+[inputs.nix-index-database]
+url = "github:nix-community/nix-index-database"
+
+[inputs.nix-index-database.follows]
+nixpkgs = "nixpkgs"
+
+[inputs.nixpkgs]
+url = "github:NixOS/nixpkgs/nixos-unstable"
+
+[inputs.preservation]
+url = "github:rebmit/preservation?rev=62d6b876401a91e974da3a383393f0974b78ebdf"

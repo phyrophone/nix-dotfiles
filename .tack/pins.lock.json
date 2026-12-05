@@ -1,0 +1,78 @@
+{
+  "$declared": {
+    "disko": "github:nix-community/disko",
+    "hjem": "github:feel-co/hjem",
+    "kclock": "github:phyrophone/kclock",
+    "niri": "github:epireyn/niri-flake",
+    "nix-index-database": "github:nix-community/nix-index-database",
+    "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
+    "preservation": "github:rebmit/preservation?rev=62d6b876401a91e974da3a383393f0974b78ebdf"
+  },
+  "disko": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "disko",
+    "rev": "b4b178f363e2e301a6137d734414b1c0182690aa",
+    "narHash": "sha256-D95UsazXHYGv3cCKoiKAdkWttY+IewbtrCy1IB/b7rQ=",
+    "lastModified": 1796026689,
+    "public": true
+  },
+  "hjem": {
+    "type": "github",
+    "owner": "feel-co",
+    "repo": "hjem",
+    "rev": "ac916fbd74489f393eace13ad36e46c780cee273",
+    "narHash": "sha256-3baDGAqh9WHnXmWUvf/lAuwhY0+yIeNYvGhOcfUg7cw=",
+    "lastModified": 1796127263,
+    "public": true
+  },
+  "kclock": {
+    "type": "github",
+    "owner": "phyrophone",
+    "repo": "kclock",
+    "rev": "66b1d0ae2c84d5af1452e9b4226303517174c3aa",
+    "narHash": "sha256-zLmb1MdbTBWnh5cI72L0lUEwedFKvTIFb3iiHqzAbFw=",
+    "lastModified": 1791189945,
+    "archive": {
+      "hash": "sha256-i+Jr2aLdnXmH7WaPRPYBRDy5aZedLVO5pnGBA+sI1P4=",
+      "outHash": "sha256-jMyC24ABc1YHFFsEuE9L6mVmWchpQQ5NE/Pn3qA2wM4="
+    },
+    "public": true
+  },
+  "niri": {
+    "type": "github",
+    "owner": "epireyn",
+    "repo": "niri-flake",
+    "rev": "f8053dcb51c6f16ba315c34054fbd508a8c25433",
+    "narHash": "sha256-udbKk7K4WX0b6mkzCfjx0geyGbvzbwIO2LUTBuHqScQ=",
+    "lastModified": 1796490709,
+    "public": true
+  },
+  "nix-index-database": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "nix-index-database",
+    "rev": "dc814325a5da6712f1eaa5f99cfa5f9ce4aa3cb5",
+    "narHash": "sha256-Qe8pt4CGwko+PM9q69RPUXo2SzxUH7IRA0hUMj6rzn4=",
+    "lastModified": 1796022594,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+    "lastModified": 1796087880,
+    "public": true
+  },
+  "preservation": {
+    "type": "github",
+    "owner": "rebmit",
+    "repo": "preservation",
+    "rev": "62d6b876401a91e974da3a383393f0974b78ebdf",
+    "narHash": "sha256-peBVfiKlJOPXJeB8Wcw3ImlG/k3Y972OohKsa5YDWSc=",
+    "lastModified": 1792873267,
+    "public": true
+  }
+}
