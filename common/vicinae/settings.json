@@ -27,6 +27,36 @@
       "floating_status_bar": true
    },
    "providers": {
+      "ai": {
+         "enabled": false
+      },
+      "browser-extension": {
+         "enabled": false
+      },
+      "core": {
+         "entrypoints": {
+            "report-bug": {
+               "enabled": false
+            },
+            "sponsor": {
+               "enabled": false
+            }
+         }
+      },
+      "dictation": {
+         "enabled": false
+      },
+      "font": {
+         "enabled": true
+      },
+      "raycast-compat": {
+         "enabled": false,
+         "entrypoints": {
+            "store": {
+               "enabled": true
+            }
+         }
+      },
       "snippets": {
          "preferences": {
             "enabled": true,
@@ -35,6 +65,12 @@
             "prePasteDelay": "0",
             "undo": true
          }
+      },
+      "system": {
+         "enabled": false
+      },
+      "wm": {
+         "enabled": false
       }
    }
 }
