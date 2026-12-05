@@ -45,6 +45,7 @@
           ".local/share/Paradox Interactive"
           ".local/share/muse-sounds-manager"
           ".local/share/MuseSampler"
+          ".local/share/akregator"
 
           ".local/state/noctalia"
           ".local/state/vicinae"

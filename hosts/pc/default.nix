@@ -12,6 +12,7 @@
     ../../common/entertainment/games.nix
     ../../common/entertainment/vesktop.nix
     ../../common/entertainment/music.nix
+    ../../common/entertainment/rss.nix
     ../../common/wezterm/wezterm.nix
     ../../common/vscode.nix
     ../../common/direnv.nix
