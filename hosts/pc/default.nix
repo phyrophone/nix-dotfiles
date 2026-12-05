@@ -28,6 +28,8 @@
 
   networking.hostName = "pc";
 
+  programs.kdeconnect.enable = true;
+
   programs.nh.flake = "/home/zephyr/Documents/nixos";
 
   users.users.zephyr = {
