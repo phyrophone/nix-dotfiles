@@ -22,6 +22,7 @@
         modules = [
           ./hosts/server/default.nix
           inputs.disko.nixosModules.disko
+          inputs.nix-index-database.nixosModules.default
         ];
         specialArgs = { inherit inputs; };
       };
@@ -35,6 +36,7 @@
             "${inputs.nixpkgs}/nixos/modules/installer/cd-dvd/installation-cd-graphical-calamares-plasma6.nix"
             "${inputs.nixpkgs}/nixos/modules/installer/cd-dvd/channel.nix"
             ./hosts/iso/default.nix
+            inputs.nix-index-database.nixosModules.default
           ];
           specialArgs = { inherit inputs repo-src; };
         };
