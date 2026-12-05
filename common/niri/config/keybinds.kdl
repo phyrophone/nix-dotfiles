@@ -49,7 +49,8 @@ binds {
 
     // ─── Applications ───
     MOD+RETURN                          repeat=false hotkey-overlay-title="Open Terminal" { spawn-sh "wezterm-gui"; }
-    MOD+SPACE                           repeat=false hotkey-overlay-title="Open Vicinae" { spawn-sh "vicinae toggle"; }
+    MOD+SPACE                           repeat=false hotkey-overlay-title="Launch Program" { spawn-sh "~/.config/niri/scripts/vicinaeDeeplinkToggle vicinae://launch/applications"; }
+    MOD+SHIFT+SPACE                     repeat=false hotkey-overlay-title="Open Vicinae" { spawn-sh "vicinae toggle"; }
     MOD+B                               repeat=false hotkey-overlay-title="Open Browser" { spawn-sh "firefox"; }
     MOD+L                               repeat=false hotkey-overlay-title="Lock Screen" { spawn-sh "noctalia msg session lock"; }
     MOD+E                               repeat=false hotkey-overlay-title="File Manager" { spawn-sh "nautilus --new-window"; }

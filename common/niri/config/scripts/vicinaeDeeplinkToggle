@@ -1,0 +1,7 @@
+#! /usr/bin/env fish
+
+if vicinae state open
+	vicinae close
+else
+	vicinae deeplink $argv[1]
+end
