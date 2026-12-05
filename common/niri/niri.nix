@@ -19,6 +19,7 @@
   environment.systemPackages = with pkgs; [
     wl-clipboard
     xwayland-satellite
+    playerctl
   ];
   hjem.users.zephyr.xdg.config.files."niri".source =
     "/home/zephyr/Documents/nixos/common/niri/config";
