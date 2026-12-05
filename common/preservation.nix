@@ -52,6 +52,17 @@
           ".cache/spotify"
         ];
         files = [
+          {
+            file = ".config/kclockrc";
+            how = "symlink";
+            createLinkTarget = true;
+          }
+          {
+            file = ".config/kclockdrc";
+            how = "symlink";
+            createLinkTarget = true;
+          }
+          # ".config/kclockrc"
           ".local/share/fish/fish_history"
         ];
       };
