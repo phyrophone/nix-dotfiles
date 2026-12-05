@@ -5,6 +5,7 @@ let
     "adnauseam@rednoise.org"
     "78272b6fa58f4a1abaac99321d503a20@proton.me" # Proton Pass
     "{c88c53f2-6af9-4575-bea0-48e206743baf}" # Music Score Downloader
+    "leechblockng@proginosko.com"
   ];
 in
 {
