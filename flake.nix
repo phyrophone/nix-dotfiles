@@ -5,7 +5,7 @@
     disko.url = "github:nix-community/disko";
     disko.inputs.nixpkgs.follows = "nixpkgs";
 
-    preservation.url = "github:nix-community/preservation?ref=pull/27/head";
+    preservation.url = "github:rebmit/preservation?rev=62d6b876401a91e974da3a383393f0974b78ebdf";
 
     hjem = {
       url = "github:feel-co/hjem";
